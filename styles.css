@@ -1,0 +1,194 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-color: #555753;
+  --link-hover-color: #9685BA;
+  --heading-color: #7D775C;
+  --link-color: #B7A5DF;
+  --body-font: georgia, serif;
+}
+
+p {
+  color: var(--font-color);
+  font-size: 12px;
+  margin-bottom: 12px;
+  line-height: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: var(--link-color);
+  font-weight: bold;
+}
+
+a:hover {
+  color: var(--link-hover-color);
+  text-decoration: underline;
+}
+
+h3 {
+  font-family: var(--body-font);
+  font-style: italic;
+  color: var(--heading-color);
+  font-size: 16.8px;
+  font-weight: 100;
+  margin-top: 16.8px;
+}
+
+header #title .logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#summarycont1 p,
+#summarycont2 p {
+  font-family: var(--body-font);
+  font-style: italic;
+  font-size: 13.2px;
+  line-height: 1.8rem;
+  width: 160px;
+  text-align: center;
+}
+
+#summarycont1 {
+  width: 160px;
+  height: 174.23px;
+  margin-top: 40px;
+}
+
+#summarycount2 {
+  display: flex;
+  flex-direction: column;
+  padding-left: 15px;
+  padding-top: 10px;
+}
+
+#summary {
+  display: flex;
+  justify-content: space-between;
+}
+
+.links {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+.sidebarsec ul li a {
+  color: var(--heading-color);
+  font-size: 10px;
+}
+
+.sidebarsec ul li {
+  color: var(--font-color);
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.sidebarsec li {
+  line-height: 1.3em;
+  background: transparent url(http://csszengarden.com/001/cr1.gif) no-repeat top center;
+  display: block;
+  padding-top: 5px;
+  margin-bottom: 5px;
+  list-style-type: none;
+}
+
+.sidebar ul {
+  margin: 0;
+  padding: 0;
+}
+
+.bc {
+  width: 150px;
+  height: 574px;
+}
+
+#container {
+  display: flex;
+}
+
+#topleft {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+#topleft img {
+  max-width: 500px;
+  height: auto;
+}
+
+
+#pagewrapper,
+.container {
+  position: relative;
+  z-index: 1;
+}
+
+#pagewrapper {
+  padding-top: 30px;
+  padding-left: 110px;
+}
+
+#hero {
+  display: flex;
+}
+
+.container {
+  position: relative;
+  background-image: url("img/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+}
+
+.container img.bc {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#bottomright {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+}
+
+
+body {
+  position: relative;
+  min-height: 100%;
+
+}
+
+#bottomright img {
+  width: 200px;
+  height: auto;
+
+}
+
+body {
+  padding-bottom: 30px;
+}
+
+.sidebarsec {
+  background: url("http://csszengarden.com/001/paper-bg.jpg") repeat-y center top;
+  padding: 10px;
+}
